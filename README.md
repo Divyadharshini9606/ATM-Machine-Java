@@ -20,11 +20,13 @@ A simple console-based ATM Machine Management System developed using Java. This 
 ## Project Structure
 
 ```
-ATM-Machine/
-│── ATM.java
-│── AtmOperationInterf.java
-│── AtmOperationImpl.java
-│── MainClass.java
+src
+└── com
+    └── sjprogramming
+        ├── ATM.java
+        ├── AtmOperationInterf.java
+        ├── AtmOperationImpl.java
+        └── MainClass.java
 ```
 
 ## How It Works
